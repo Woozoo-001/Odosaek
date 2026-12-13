@@ -1,0 +1,2 @@
+# Odosaek
+Korean Dialect Translator
